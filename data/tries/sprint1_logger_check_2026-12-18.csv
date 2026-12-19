@@ -1,0 +1,7 @@
+try_id,timestamp,condition,settings_id,hand,result,screw,screw_angle_deg,engage_distance_mm,engage_depth_mm,engage_angle_deg,slip_distance_mm,slip_angle_deg,turns_per_second,contact_amplitude,tick_amplitude,bottom_out_amplitude,time_to_engage_s,time_to_seat_s,total_time_s,grabs,engages,slips,lift_offs,annoyed_at_s,note
+1,2026-12-18T22:39:56,floating,Sprint1_Fastening,right,abandoned,Screw 4 (45 deg),45,3,6,15,8,30,4,0.5,0.3,1,8.57,,12.75,1,1,1,0,,
+2,2026-12-18T22:40:17,floating,Sprint1_Fastening,right,seated,Screw 4 (45 deg),45,3,6,15,8,30,4,0.5,0.3,1,9.85,9,18.85,1,3,1,1,1.15 2.11 5.86,
+3,2026-12-18T22:40:31,floating,Sprint1_Fastening,right,seated,Screw 3 (30 deg),30,3,6,15,8,30,4,0.5,0.3,1,8.29,5.61,13.9,0,2,1,1,,
+4,2026-12-18T22:40:38,floating,Sprint1_Fastening,right,seated,Screw 2 (15 deg),15,3,6,15,8,30,4,0.5,0.3,1,1.33,5.26,6.6,0,2,2,0,,
+5,2026-12-18T22:40:50,floating,Sprint1_Fastening,right,seated,Screw 1 (0 deg),0,3,6,15,8,30,4,0.5,0.3,1,6.82,5.54,12.36,0,2,2,0,,
+6,2026-12-18T22:41:05,floating,Sprint1_Fastening,right,seated,Screw 5 (flat),90,3,6,15,8,30,4,0.5,0.3,1,11.08,4.25,15.33,0,1,1,0,,
